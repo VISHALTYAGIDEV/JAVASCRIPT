@@ -1,0 +1,3 @@
+steps which i ahev followed to learn the js
+- learn basic syntex
+- variables->operators
