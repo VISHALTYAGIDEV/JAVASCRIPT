@@ -1,0 +1,12 @@
+body{
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+#b1{
+    font-size: 5em;
+    padding : 10px 25px;
+    border-radius: 5px
+}
+#mylabel{
+        font-size: 3em;
+}
