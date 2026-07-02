@@ -6,12 +6,8 @@ objects
 in js we dont have to define data types  as  it is dynamically typed
 🧠 What does "dynamically typed" mean?
 It means:
-
 You don’t have to say whether a variable is a number, string, or something else.
-
 JavaScript figures it out automatically when the code runs.
-
-
 */
 
 // var a=100  this is old way instead use 

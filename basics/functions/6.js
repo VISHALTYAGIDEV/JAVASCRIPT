@@ -3,3 +3,6 @@
 function flipBoolean(input) {
     return !Boolean(input);
 }
+
+let a = flipBoolean(true)
+console.log(a)

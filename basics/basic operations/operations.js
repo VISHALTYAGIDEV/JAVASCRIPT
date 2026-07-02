@@ -11,3 +11,5 @@ let multiply=6*7
 let divide=7/3
 let modulo=2%1
 let power =2**1000
+
+// same data types honge to operators lagenge varna nahi lagenge

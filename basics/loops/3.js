@@ -1,9 +1,9 @@
 // take input from the user and store it in array until he says stop
 
 let dogNames = []
-let dog
+let dog ;
 do {
-    dog=prompt(`please enter your dog name (type "stop to finish")`)
+    dog = Window.prompt(`please enter your dog name (type "stop to finish")`)
     if(dog!=="stop"){
         dogNames.push(dog)
     }

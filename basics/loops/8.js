@@ -11,3 +11,17 @@ for (const num of numbers) {
     
 }
 console.log(newnumbers);
+
+
+/*let arr = [10, 20, 30]
+
+for (const i in arr) {
+    console.log(i)    // 0, 1, 2  → index deta hai
+}
+
+for (const val of arr) {
+    console.log(val)  // 10, 20, 30  → value deta hai
+}
+
+for...in → objects ke liye, keys deta hai
+for...of → arrays ke liye, values deta hai */

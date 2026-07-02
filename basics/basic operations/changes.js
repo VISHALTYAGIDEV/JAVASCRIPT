@@ -11,7 +11,11 @@ console.log(myName);
 
 const username="pagaldotcom"
 
-username="pagal"
+// username="pagal"
 
 console.log(username)
 // it will not chane the value of username as it is a constat  variable it will throw an
+
+var num = 20;
+var num = 10 ;
+console.log(num)
