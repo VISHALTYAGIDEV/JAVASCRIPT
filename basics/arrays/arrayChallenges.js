@@ -9,6 +9,7 @@ let teaFlavors = ["green tea", "black tea", "oolong tea"];
 
 const firstTea = teaFlavors[0];
 
+
 /* 
 2. Declare an array named `cities` containing `"London"`, `"Tokyo"`, `"Paris"`, and `"New York"`. 
    Access the third element in the array and store it in a variable named `favoriteCity`.
