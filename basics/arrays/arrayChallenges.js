@@ -15,7 +15,7 @@ const firstTea = teaFlavors[0];
    Access the third element in the array and store it in a variable named `favoriteCity`.
 */
 
-let cities = ["London", "Tokyo", "Paris", "New York"];
+let cities = ["London", "Tokyo", "Paris", "New York"]
 const favoriteCity = cities[2];
 
 /* 
